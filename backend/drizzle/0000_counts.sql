@@ -1,0 +1,1 @@
+CREATE TABLE daily(day TEXT NOT NULL, scene TEXT NOT NULL, metric TEXT NOT NULL,total INTEGER NOT NULL DEFAULT 0,PRIMARY KEY(day,scene,metric));
